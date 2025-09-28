@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gallery — SNAELAND</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <div class="logo">SNA</div>
+        <div class="brand-text">
+          <strong>SNAELAND</strong>
+          <small>Weaving Your Dreams</small>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="packages.html">Packages</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-head">
+      <h1>Gallery</h1>
+      <p class="subtitle">A visual journey — one snapshot at a time.</p>
+    </section>
+
+    <section class="photo-grid">
+      <div class="grid">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80" alt="">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="">
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=80" alt="">
+        <img src="https://images.unsplash.com/photo-1444090542259-0af8fa96557e?auto=format&fit=crop&w=900&q=80" alt="">
+      </div>
+
+      <div class="gallery-controls">
+        <a class="btn primary" href="packages.html">Book a Photo Tour</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>SNAELAND</strong>
+        <p>travel@snaeland.io</p>
+      </div>
+      <div>
+        <p>Connecticut 35624</p>
+        <p>Instagram: @snaeland</p>
+      </div>
+    </div>
+    <div class="site-legal container">
+      <small>SNAELAND — Terms & Conditions — © 2024. All Rights Reserved.</small>
+    </div>
+  </footer>
+
+  <script>
+    (function(){ document.querySelectorAll('.main-nav a').forEach(a=>{ if (a.getAttribute('href') === 'gallery.html') a.classList.add('active'); }) })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — SNAELAND</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <div class="logo">SNA</div>
+        <div class="brand-text">
+          <strong>SNAELAND</strong>
+          <small>Weaving Your Dreams</small>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="packages.html">Packages</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="about-hero">
+      <h1>Our Journey</h1>
+      <p class="lead">A love letter to the land of fire and ice — how SNAELAND started and what drives our tours.</p>
+    </section>
+
+    <section class="about-content">
+      <h2>How it began</h2>
+      <p>It all began with a single journey — a trip to the land of fire and ice that sparked a profound love for Iceland.
+         Enchanted by its rugged beauty and rich culture, we knew we had found something truly special. From that first trip
+         we built carefully curated experiences for travelers seeking authentic, sustainable, and memorable adventures.</p>
+
+      <h3>What we offer</h3>
+      <ul>
+        <li>Guided small-group tours</li>
+        <li>Custom itineraries</li>
+        <li>Expert local guides</li>
+        <li>Photography-friendly routes</li>
+      </ul>
+    </section>
+
+    <section class="team">
+      <h2>Meet Our Guides</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80" alt="Guide">
+          <div class="card-body">
+            <h4>Jón</h4>
+            <p>Local guide — glacier specialist and storyteller.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1545996124-1f2b2b1b6a30?auto=format&fit=crop&w=800&q=80" alt="Guide">
+          <div class="card-body">
+            <h4>Anna</h4>
+            <p>Wildlife & culture guide with 10+ years experience.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>SNAELAND</strong>
+        <p>travel@snaeland.io</p>
+      </div>
+      <div>
+        <p>Connecticut 35624</p>
+        <p>Instagram: @snaeland</p>
+      </div>
+    </div>
+    <div class="site-legal container">
+      <small>SNAELAND — Terms & Conditions — © 2024. All Rights Reserved.</small>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      document.querySelectorAll('.main-nav a').forEach(a=>{
+        if (a.getAttribute('href') === 'about.html') a.classList.add('active');
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SNAELAND — Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <div class="logo">SNA</div>
+        <div class="brand-text">
+          <strong>SNAELAND</strong>
+          <small>Weaving Your Dreams</small>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="packages.html">Packages</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="hero-left container">
+        <h1>Weaving Your Dreams into Unforgettable Adventures</h1>
+        <p class="lead">Immerse yourself in the captivating landscapes of Iceland — from volcanic wilderness to aurora-lit skies.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="packages.html">Booking Now</a>
+          <a class="btn ghost" href="destinations.html">Explore Destinations</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80" alt="Aurora over mountains">
+      </div>
+    </section>
+
+    <!-- Quick stats -->
+    <section class="stats container">
+      <div class="stat">
+        <h3>95%</h3>
+        <p>Popular Destinations</p>
+      </div>
+      <div class="stat">
+        <h3>72+</h3>
+        <p>Experienced Guides</p>
+      </div>
+      <div class="stat">
+        <h3>250+</h3>
+        <p>Trips Completed</p>
+      </div>
+    </section>
+
+    <!-- Intro story (from PDF) -->
+    <section class="story container">
+      <h2>Our Story</h2>
+      <p>It all began with a single journey — a trip to the land of fire and ice that sparked a profound love for Iceland.
+         Enchanted by its rugged beauty and rich culture, we knew we had found something truly special.</p>
+    </section>
+
+    <!-- Featured destinations -->
+    <section class="featured-dest container">
+      <div class="section-head">
+        <h2>Featured Destinations</h2>
+        <p class="subtitle">A unique blend of adventure, culture, and natural wonders</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80" alt="Askja Caldera">
+          <div class="card-body">
+            <h3>Askja Caldera</h3>
+            <p>Explore desolate volcanic landscapes — Askja promises an unforgettable terrain of lava and lakes.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80" alt="Mossy Mountain">
+          <div class="card-body">
+            <h3>Mossy Mountain Hillside</h3>
+            <p>Find peace and serenity among rolling mossy hills and panoramic viewpoints.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Reynisfjara">
+          <div class="card-body">
+            <h3>Reynisfjara Black Sand Beach</h3>
+            <p>Experience the dramatic volcanic shores and towering basalt columns.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Small gallery preview -->
+    <section class="gallery-preview container">
+      <h2>Photo Journey</h2>
+      <p>A visual journey through the lens — snapshots capturing the essence of our travel adventures.</p>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=640&q=80" alt="">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=640&q=80" alt="">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=640&q=80" alt="">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=640&q=80" alt="">
+      </div>
+      <div class="explore-more">
+        <a class="btn outline" href="gallery.html">Explore More</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong>SNAELAND</strong>
+        <p>Your gateway to the extraordinary.</p>
+      </div>
+      <div class="footer-right">
+        <p>contact: travel@snaeland.io</p>
+        <p>Connecticut 35624</p>
+        <p>Instagram: @snaeland</p>
+      </div>
+    </div>
+    <div class="site-legal container">
+      <small>SNAELAND — Terms & Conditions — © 2024. All Rights Reserved.</small>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const links = document.querySelectorAll('.main-nav a');
+      links.forEach(a => {
+        if (a.getAttribute('href') === location.pathname.split('/').pop() || (location.pathname.endsWith('/') && a.getAttribute('href') === 'index.html')) {
+          a.classList.add('active');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
